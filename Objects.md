@@ -1,4 +1,3 @@
-## Objects
 Objects can be rendered by adding the following objects to the "objects" list in the taskfile
 ### Spheres
 ```
